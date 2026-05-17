@@ -34,32 +34,32 @@
 	.globl	_Z9factorialx
 	.def	_Z9factorialx;	.scl	2;	.type	32;	.endef
 	.seh_proc	_Z9factorialx
-_Z9factorialx:           //long long factorial(long long n)
-.LFB0:                   //Метка на начало функции
-	pushq	%rbp             //Сохранение старого укателя кадра стека
+_Z9factorialx:           ;long long factorial(long long n)
+.LFB0:                   ;Метка на начало функции
+	pushq	%rbp             ;Сохранение старого укателя кадра стека
 	.seh_pushreg	%rbp     
-	movq	%rsp, %rbp       //Установка нового указателя кадра стека
+	movq	%rsp, %rbp       ;Установка нового указателя кадра стека
 	.seh_setframe	%rbp, 0  
-	subq	$16, %rsp        //Выделение 16 байт на стеке для переменных 
+	subq	$16, %rsp        ;Выделение 16 байт на стеке для переменных 
 	.seh_stackalloc	16       
 	.seh_endprologue         
-	movq	%rcx, 16(%rbp)   //Аргумент n сохраняется на стеке
-	movq	$1, -8(%rbp)     //result = 1
-	movq	$1, -16(%rbp)    //i = 1
-.L3:                     //Начало цикла
-	movq	-16(%rbp), %rax  //Загрузить i в rax
-	cmpq	16(%rbp), %rax   //Сравнение i и n
-	jg	.L2                //Если i>n, то выход из цикла и перейти на .L2
-	movq	-8(%rbp), %rax   //rax = result
-	imulq	-16(%rbp), %rax  //rax = result*i
-	movq	%rax, -8(%rbp)   //result = rax
-	addq	$1, -16(%rbp)    //i++
-	jmp	.L3                //Переходит на проверку условия
-.L2:                     //Выход из цикла
-	movq	-8(%rbp), %rax   //rax = result
-	addq	$16, %rsp        //Восстановить стек, доступ к перезаписи
-	popq	%rbp             //Восстановить старый укатель кадра стека
-	ret                    //Возврат в вызывающую функцию
+	movq	%rcx, 16(%rbp)   ;Аргумент n сохраняется на стеке
+	movq	$1, -8(%rbp)     ;result = 1
+	movq	$1, -16(%rbp)    ;i = 1
+.L3:                     ;Начало цикла
+	movq	-16(%rbp), %rax  ;Загрузить i в rax
+	cmpq	16(%rbp), %rax   ;Сравнение i и n
+	jg	.L2                ;Если i>n, то выход из цикла и перейти на .L2
+	movq	-8(%rbp), %rax   ;rax = result
+	imulq	-16(%rbp), %rax  ;rax = result*i
+	movq	%rax, -8(%rbp)   ;result = rax
+	addq	$1, -16(%rbp)    ;i++
+	jmp	.L3                ;Переходит на проверку условия
+.L2:                     ;Выход из цикла
+	movq	-8(%rbp), %rax   ;rax = result
+	addq	$16, %rsp        ;Восстановить стек, доступ к перезаписи
+	popq	%rbp             ;Восстановить старый укатель кадра стека
+	ret                    ;Возврат в вызывающую функцию
 	.seh_endproc             
 	.ident	"GCC: (x86_64-posix-seh-rev0, Built by MinGW-W64 project) 8.1.0"
 ```
@@ -244,5 +244,8 @@ run: 1.exe
 ```
 <img width="622" height="234" alt="image" src="https://github.com/user-attachments/assets/ec7c04a2-1c5f-40a3-b2b2-5410b8326bce" />
 
-## Лабораторная 2 :
-Продолжение следует...
+## Лабораторная 2:
+Видео по созданию виртуальной машины и установки arch linux в oracle virtualbox:
+
+
+
