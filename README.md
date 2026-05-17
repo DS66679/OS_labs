@@ -245,7 +245,7 @@ run: 1.exe
 <img width="622" height="234" alt="image" src="https://github.com/user-attachments/assets/ec7c04a2-1c5f-40a3-b2b2-5410b8326bce" />
 
 ## Лабораторная 2:
-Видео по созданию виртуальной машины и установки arch linux в oracle virtualbox:
+### [Видео по созданию виртуальной машины и установки arch linux в oracle virtualbox:](arch_linux.mp4)
 
-
-
+## Лабораторная 3a:
+...
