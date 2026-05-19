@@ -248,4 +248,20 @@ run: 1.exe
 ### [Видео по созданию виртуальной машины и установки arch linux в oracle virtualbox:](arch_linux.mp4)
 
 ## Лабораторная 3a:
-...
+### Вариант 1 - Скопировать из все изображения в папку резервного хранения.<br>
+### Создание папок, из которой будем копировать и в которую будем копировать, и программы-скрипта на языке bash через nano:
+<img width="322" height="50" alt="image" src="https://github.com/user-attachments/assets/a31dd86c-59ad-4bb6-92c5-fdc9e5ae4655" /> <br>
+
+<img width="520" height="220" alt="image" src="https://github.com/user-attachments/assets/a0c8fe72-7e92-4f6d-a127-62851ac6dc22" /> <br>
+### Создание картинок для копирования и лишнего txt файла. Запуск скрипта и проверка копирования:
+<img width="444" height="194" alt="image" src="https://github.com/user-attachments/assets/5e45c4fe-3cd6-41a5-adae-c342808671f3" />
+
+## Лабораторная 3b:
+### Изменение скрипта под powershell:
+<img width="231" height="39" alt="image" src="https://github.com/user-attachments/assets/778f6516-ee09-4dd8-94eb-80817494b186" /><br>
+
+<img width="430" height="172" alt="image" src="https://github.com/user-attachments/assets/aed2e505-beaa-48d0-b201-ac47377739b0" /><br>
+
+<img width="425" height="403" alt="image" src="https://github.com/user-attachments/assets/98eb4470-4f4f-4adc-a913-fb46a7fb14d2" />
+
+
